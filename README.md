@@ -1,10 +1,10 @@
-# 双屏等比定屏工具 (Dual Screen Freezer) v4.6.0
+# DSF - 双屏等比定屏工具（Dual Screen Freezer） v4.6.0
 
 ![AutoHotkey v2](https://img.shields.io/badge/Language-AutoHotkey_v2-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows_10_%7C_11-0078D6.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-**双屏等比定屏工具 (Dual Screen Freezer)** 是一款专为双屏教学、演讲汇报、会议演示及多任务协作环境打造的系统级高效辅助工具。它能够一键完美抓拍并无缝冻结副屏（大屏/投影）画面，同时让主屏（讲台屏）保持自由操作，彻底解决演示过程中的隐蔽性与多任务调度难题。
+**DSF（Dual Screen Freezer）** —— 双屏等比定屏工具，是一款专为双屏教学、演讲汇报、会议演示及多任务协作环境打造的系统级高效辅助工具。它能够一键完美抓拍并无缝冻结副屏（大屏/投影）画面，同时让主屏（讲台屏）保持自由操作，彻底解决演示过程中的隐蔽性与多任务调度难题。
 
 ---
 
@@ -56,6 +56,8 @@
 
 ## 📄 开源许可
 
-本项目采用 [MIT License](LICENSE) 许可协议。## ☕️ 赞助支持
+本项目采用 [MIT License](LICENSE) 许可协议。
+
+## ☕️ 赞助支持
 
 
